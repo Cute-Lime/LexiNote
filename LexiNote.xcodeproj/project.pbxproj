@@ -1,0 +1,357 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8E68305830D21CB30099410B /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 8E68305730D21CB30099410B /* FirebaseAuth */; };
+		8E68305A30D21CB30099410B /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 8E68305930D21CB30099410B /* FirebaseCore */; };
+		8E68305D30D21CEA0099410B /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 8E68305C30D21CEA0099410B /* GoogleSignIn */; };
+		8E68305F30D21CEA0099410B /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 8E68305E30D21CEA0099410B /* GoogleSignInSwift */; };
+		8E68306830D222BA0099410B /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 8E68306730D222BA0099410B /* FirebaseFirestore */; };
+		8EE26E2930E2174C004C5858 /* DATA_SOURCES.md in Resources */ = {isa = PBXBuildFile; fileRef = 8EE26E2830E2174C004C5858 /* DATA_SOURCES.md */; };
+		8EE26E2B30E21756004C5858 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 8EE26E2A30E21756004C5858 /* README.md */; };
+		8EE26E2D30E21BFB004C5858 /* Screenshot3.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EE26E2C30E21BFB004C5858 /* Screenshot3.png */; };
+		8EE26E2F30E21C0A004C5858 /* Screenshot2.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EE26E2E30E21C0A004C5858 /* Screenshot2.png */; };
+		8EE26E3130E21C1B004C5858 /* Screenshot1.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EE26E3030E21C1B004C5858 /* Screenshot1.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8EE26E2830E2174C004C5858 /* DATA_SOURCES.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = DATA_SOURCES.md; sourceTree = "<group>"; };
+		8EE26E2A30E21756004C5858 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		8EE26E2C30E21BFB004C5858 /* Screenshot3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Screenshot3.png; sourceTree = "<group>"; };
+		8EE26E2E30E21C0A004C5858 /* Screenshot2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Screenshot2.png; sourceTree = "<group>"; };
+		8EE26E3030E21C1B004C5858 /* Screenshot1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Screenshot1.png; sourceTree = "<group>"; };
+		A1000001 /* LexiNote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LexiNote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		8E68307030D36EDA0099410B /* Exceptions for "LexiNote" folder in "LexiNote" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A1000006 /* LexiNote */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A1000002 /* LexiNote */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8E68307030D36EDA0099410B /* Exceptions for "LexiNote" folder in "LexiNote" target */,
+			);
+			path = LexiNote;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E68305A30D21CB30099410B /* FirebaseCore in Frameworks */,
+				8E68305830D21CB30099410B /* FirebaseAuth in Frameworks */,
+				8E68305D30D21CEA0099410B /* GoogleSignIn in Frameworks */,
+				8E68306830D222BA0099410B /* FirebaseFirestore in Frameworks */,
+				8E68305F30D21CEA0099410B /* GoogleSignInSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1000004 = {
+			isa = PBXGroup;
+			children = (
+				A1000002 /* LexiNote */,
+				8EE26E2830E2174C004C5858 /* DATA_SOURCES.md */,
+				8EE26E2A30E21756004C5858 /* README.md */,
+				8EE26E2C30E21BFB004C5858 /* Screenshot3.png */,
+				8EE26E2E30E21C0A004C5858 /* Screenshot2.png */,
+				8EE26E3030E21C1B004C5858 /* Screenshot1.png */,
+				A1000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1000001 /* LexiNote.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1000006 /* LexiNote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1000010 /* Build configuration list for PBXNativeTarget "LexiNote" */;
+			buildPhases = (
+				A1000007 /* Sources */,
+				A1000003 /* Frameworks */,
+				A1000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A1000002 /* LexiNote */,
+			);
+			name = LexiNote;
+			packageProductDependencies = (
+				8E68305730D21CB30099410B /* FirebaseAuth */,
+				8E68305930D21CB30099410B /* FirebaseCore */,
+				8E68305C30D21CEA0099410B /* GoogleSignIn */,
+				8E68305E30D21CEA0099410B /* GoogleSignInSwift */,
+				8E68306730D222BA0099410B /* FirebaseFirestore */,
+			);
+			productName = LexiNote;
+			productReference = A1000001 /* LexiNote.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1000009 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					A1000006 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = A1000011 /* Build configuration list for PBXProject "LexiNote" */;
+			developmentRegion = "zh-Hant";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hant",
+			);
+			mainGroup = A1000004;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8E68305630D21CB30099410B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				8E68305B30D21CEA0099410B /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A1000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1000006 /* LexiNote */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8EE26E2B30E21756004C5858 /* README.md in Resources */,
+				8EE26E2F30E21C0A004C5858 /* Screenshot2.png in Resources */,
+				8EE26E2930E2174C004C5858 /* DATA_SOURCES.md in Resources */,
+				8EE26E3130E21C1B004C5858 /* Screenshot1.png in Resources */,
+				8EE26E2D30E21BFB004C5858 /* Screenshot3.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1000012 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1000013 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1000014 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PR6LZ2A37Y;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LexiNote/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "詞記";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.linyanyu.LexiNote;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1000015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PR6LZ2A37Y;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LexiNote/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "詞記";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.linyanyu.LexiNote;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1000010 /* Build configuration list for PBXNativeTarget "LexiNote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000014 /* Debug */,
+				A1000015 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1000011 /* Build configuration list for PBXProject "LexiNote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000012 /* Debug */,
+				A1000013 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8E68305630D21CB30099410B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.3.0;
+			};
+		};
+		8E68305B30D21CEA0099410B /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8E68305730D21CB30099410B /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8E68305630D21CB30099410B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		8E68305930D21CB30099410B /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8E68305630D21CB30099410B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		8E68305C30D21CEA0099410B /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8E68305B30D21CEA0099410B /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		8E68305E30D21CEA0099410B /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8E68305B30D21CEA0099410B /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		8E68306730D222BA0099410B /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8E68305630D21CB30099410B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A1000009 /* Project object */;
+}

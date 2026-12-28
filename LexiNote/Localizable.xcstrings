@@ -1,0 +1,3412 @@
+{
+  "sourceLanguage" : "zh-Hant",
+  "strings" : {
+    "「其他」只會在沒有任何可辨識主題時使用，不會出現在主題選項中。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "“Other” is used only when no recognizable topic is available and does not appear among the topic options."
+          }
+        }
+      }
+    },
+    "/ %lld" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "/ %lld"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "/ %lld"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "/ %lld"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "/ %lld"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "/ %lld"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ · %2$@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ 整理・僅供參考" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@ organized · for reference only"
+          }
+        }
+      }
+    },
+    "%@，你的學習設定已完成。準備好開始今天的學習了嗎？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@, your learning setup is complete. Ready to start today's study?"
+          }
+        }
+      }
+    },
+    "%lld" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld / %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$lld / %2$lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld / %2$lld"
+          }
+        }
+      }
+    },
+    "%lld 個" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld item"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld items"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld items"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld 個"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld 個"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld 題" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld question"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld questions"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld questions"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld 題"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld 題"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "• %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "• %@"
+          }
+        }
+      }
+    },
+    "A1–A2：基礎日常用語\nB1–B2：中階、較複雜或常見於學習與工作情境\nC1–C2：進階、抽象、正式或較少見的用語。\n\n難度由 AI 依詞彙常見度、抽象程度、句法複雜度與使用情境估計，僅供參考。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "A1–A2: Basic everyday vocabulary\nB1–B2: Intermediate, more complex, or commonly used in learning and work contexts\nC1–C2: Advanced, abstract, formal, or less common vocabulary.\n\nDifficulty is estimated by AI based on word frequency, level of abstraction, syntactic complexity, and usage context, and is for reference only."
+          }
+        }
+      }
+    },
+    "Aa" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aa"
+          }
+        }
+      }
+    },
+    "AI 不會替沒有意義的內容捏造單字解釋。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI does not fabricate word explanations for meaningless content."
+          }
+        }
+      }
+    },
+    "AI 來源" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI Source"
+          }
+        }
+      }
+    },
+    "AI 服務" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI Service"
+          }
+        }
+      }
+    },
+    "AI 查詞與翻譯" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI Lookup and Translation"
+          }
+        }
+      }
+    },
+    "AI 設定" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI Settings"
+          }
+        }
+      }
+    },
+    "App 會回到首次開啟流程，但不會刪除內建單字或學習紀錄。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "The app will return to the initial setup flow, but built-in words and learning records will not be deleted."
+          }
+        }
+      }
+    },
+    "App 語言" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "App Language"
+          }
+        }
+      }
+    },
+    "CEFR 難度說明" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "CEFR Difficulty Guide"
+          }
+        }
+      }
+    },
+    "English" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "English"
+          }
+        }
+      }
+    },
+    "Groq API Key（gsk_...）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Groq API Key (gsk_...)"
+          }
+        }
+      }
+    },
+    "Groq Cloud" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Groq Cloud"
+          }
+        }
+      }
+    },
+    "Groq Cloud 狀態" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Groq Cloud Status"
+          }
+        }
+      }
+    },
+    "Groq Cloud 需要網路連線；API Key 僅儲存在本機 Keychain。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Groq Cloud requires an internet connection; the API Key is stored only in the local Keychain."
+          }
+        }
+      }
+    },
+    "Groq Cloud 需要網路連線；API Key 只會儲存在本機 Keychain。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Groq Cloud requires an internet connection; the API Key is stored only in the local Keychain."
+          }
+        }
+      }
+    },
+    "Groq 回應中…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Groq is responding…"
+          }
+        }
+      }
+    },
+    "LexiNote" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "LexiNote"
+          }
+        }
+      }
+    },
+    "Lv.%lld/5" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Lv.%lld/5"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Lv.%lld/5"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Lv.%lld/5"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Lv.%lld/5"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Lv.%lld/5"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "下一張" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Next Card"
+          }
+        }
+      }
+    },
+    "下一步" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Next"
+          }
+        }
+      }
+    },
+    "下一題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Next Question"
+          }
+        }
+      }
+    },
+    "下次複習：%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Next review: %@"
+          }
+        }
+      }
+    },
+    "下次開啟 App 時會重新顯示教學提示。" : {
+
+    },
+    "不同詞性與詞義" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Different parts of speech and meanings"
+          }
+        }
+      }
+    },
+    "主題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Topic"
+          }
+        }
+      }
+    },
+    "主題分類" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Topic Categories"
+          }
+        }
+      }
+    },
+    "之後可以在「我的」頁面隨時修改。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "You can change this anytime in My."
+          }
+        }
+      }
+    },
+    "今日" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Today"
+          }
+        }
+      }
+    },
+    "今日一字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Word of the Day"
+          }
+        }
+      }
+    },
+    "今日加入" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Added Today"
+          }
+        }
+      }
+    },
+    "今日測驗" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Today’s Quiz"
+          }
+        }
+      }
+    },
+    "今日目標" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Today’s Goal"
+          }
+        }
+      }
+    },
+    "介系詞" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Preposition"
+          }
+        }
+      }
+    },
+    "以下分析以修正後的句子為基礎。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "The following analysis is based on the corrected sentence."
+          }
+        }
+      }
+    },
+    "你已完成 %lld 次測驗" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "You’ve completed %lld quiz"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "You’ve completed %lld quizzes"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "You’ve completed %lld quizzes"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "你已完成 %lld 次測驗"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "你已完成 %lld 次測驗"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "你的單字本" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Your Wordbook"
+          }
+        }
+      }
+    },
+    "你的暱稱" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Your Nickname"
+          }
+        }
+      }
+    },
+    "你看過了 %lld 個單字，已加入學習中。" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "You’ve reviewed %lld word, which is now in your learning list."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "You’ve reviewed %lld words, which are now in your learning list."
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "You’ve reviewed %lld words, which are now in your learning list."
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "你看過了 %lld 個單字，已加入學習中。"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "你看過了 %lld 個單字，已加入學習中。"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "你答對了 %lld / %lld 題。這是起始建議，之後會依學習表現持續調整。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "You answered %lld of %lld correctly. This is a starting recommendation that will adjust as you learn."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "你答對了 %1$lld / %2$lld 題。這是起始建議，之後會依學習表現持續調整。"
+          }
+        }
+      }
+    },
+    "使用" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Use"
+          }
+        }
+      }
+    },
+    "使用 Google 登入" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sign in with Google"
+          }
+        }
+      }
+    },
+    "例句" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Example Sentences"
+          }
+        }
+      }
+    },
+    "例句可以幫助你理解實際用法，也能點擊喇叭聽發音。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Example sentences help you understand how a word is used in real life, and you can tap the speaker to hear its pronunciation."
+          }
+        }
+      }
+    },
+    "例句與發音" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Example Sentences & Pronunciation"
+          }
+        }
+      }
+    },
+    "例如：I was reluctant to take the offer." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "For example: I was reluctant to take the offer."
+          }
+        }
+      }
+    },
+    "例如：resilient / take for granted" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "For example: resilient / take for granted"
+          }
+        }
+      }
+    },
+    "例如：藝術" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "For example: art"
+          }
+        }
+      }
+    },
+    "修改說明" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Correction Notes"
+          }
+        }
+      }
+    },
+    "修正結果" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Corrected Result"
+          }
+        }
+      }
+    },
+    "個人化學習" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Personalized Learning"
+          }
+        }
+      }
+    },
+    "個人筆記" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Personal Notes"
+          }
+        }
+      }
+    },
+    "儲存" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Save"
+          }
+        }
+      }
+    },
+    "儲存 Key" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Save Key"
+          }
+        }
+      }
+    },
+    "先學習一些尚未熟悉的單字；已熟悉的單字會自動排除。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Learn some words you are not familiar with first; familiar words will be excluded automatically."
+          }
+        }
+      }
+    },
+    "先想想這個單字的意思" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Think about what this word means first"
+          }
+        }
+      }
+    },
+    "先看單字與意思，再點擊繼續。看過的卡片會自動加入今天的學習進度。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Take a look at the word and its meaning, then tap Continue. Cards you view are automatically added to today's learning progress."
+          }
+        }
+      }
+    },
+    "先聽單字發音，再輸入完整拼字；英文與數字都可以輸入。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Listen to the word's pronunciation, then enter its complete spelling. You can enter letters and numbers."
+          }
+        }
+      }
+    },
+    "先花一點時間告訴我們你的學習方向，之後每次學習都會更貼近你的需要。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Take a moment to tell us about your learning goals, and each study session will be better tailored to your needs."
+          }
+        }
+      }
+    },
+    "先認識你" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Get to Know You"
+          }
+        }
+      }
+    },
+    "內建主題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Built-in Topics"
+          }
+        }
+      }
+    },
+    "內建字卡" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Built-in Word Card"
+          }
+        }
+      }
+    },
+    "全部" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "All"
+          }
+        }
+      }
+    },
+    "全部主題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "All Topics"
+          }
+        }
+      }
+    },
+    "全部加入" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Add All"
+          }
+        }
+      }
+    },
+    "共 %lld 個單字" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld word in total"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld words in total"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld words in total"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "共 %lld 個單字"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "共 %lld 個單字"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "最近七天" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Last 7 days"
+          }
+        }
+      }
+    },
+    "初步程度：%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Initial level: %@"
+          }
+        }
+      }
+    },
+    "刪除" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Delete"
+          }
+        }
+      }
+    },
+    "刪除例句" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Delete Example"
+          }
+        }
+      }
+    },
+    "副詞" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adverb"
+          }
+        }
+      }
+    },
+    "加入中…" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adding…"
+          }
+        }
+      }
+    },
+    "加入單字本" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Add to Word List"
+          }
+        }
+      }
+    },
+    "加入學習" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Add to Learning"
+          }
+        }
+      }
+    },
+    "動詞" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verb"
+          }
+        }
+      }
+    },
+    "原句有需要修正的地方" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "The original sentence needs correction."
+          }
+        }
+      }
+    },
+    "取消" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "取消加入" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Remove from Wordbook"
+          }
+        }
+      }
+    },
+    "取消收藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Unfavorite"
+          }
+        }
+      }
+    },
+    "句型分析與延伸提醒" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sentence Pattern Analysis and Further Tips"
+          }
+        }
+      }
+    },
+    "句子" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sentence"
+          }
+        }
+      }
+    },
+    "句子分析" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sentence Analysis"
+          }
+        }
+      }
+    },
+    "句子填空" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fill in the Blank"
+          }
+        }
+      }
+    },
+    "句子意思" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sentence Meaning"
+          }
+        }
+      }
+    },
+    "可以修改每日目標、程度、感興趣的主題、外觀、語言與帳號設定。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "You can adjust your daily goal, level, topics of interest, appearance, language, and account settings."
+          }
+        }
+      }
+    },
+    "可以切換淺色、深色或跟隨系統，也能選擇介面語言。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "You can switch between light mode, dark mode, or following the system, and choose the interface language."
+          }
+        }
+      }
+    },
+    "可以前往「查詢」加入第一個單字。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "You can go to “Lookup” to add your first word."
+          }
+        }
+      }
+    },
+    "可以搜尋、依主題篩選，點擊單字查看完整內容；收藏與加入單字本分開管理。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "You can search, filter by topic, and tap a word to view its full details; favorites and the wordbook are managed separately."
+          }
+        }
+      }
+    },
+    "可以輸入單字、片語、整句或文章，取得意思、例句與句型分析。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "You can enter a word, phrase, full sentence, or article to get meanings, example sentences, and sentence pattern analysis."
+          }
+        }
+      }
+    },
+    "可以選擇單字選擇題、句子填空或聽音拼字；每回合約十題。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "You can choose from multiple-choice word questions, sentence fill-in-the-blank, or spelling from audio; each round has about ten questions."
+          }
+        }
+      }
+    },
+    "可以重置學習資料、查看帳號或清除個人設定；操作前請留意提示內容。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "You can reset learning data, view your account, or clear personal settings; review the prompts before proceeding."
+          }
+        }
+      }
+    },
+    "可自由設定 5 到 100 個單字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Set anywhere from 5 to 100 words"
+          }
+        }
+      }
+    },
+    "名詞" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Noun"
+          }
+        }
+      }
+    },
+    "哪個英文單字符合這個意思？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Which English word matches this meaning?"
+          }
+        }
+      }
+    },
+    "單字／片語" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Word/Phrase"
+          }
+        }
+      }
+    },
+    "單字／片語查詢" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Word/Phrase Lookup"
+          }
+        }
+      }
+    },
+    "單字基本資料" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Word Basics"
+          }
+        }
+      }
+    },
+    "單字本" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wordbook"
+          }
+        }
+      }
+    },
+    "單字總數" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Total words"
+          }
+        }
+      }
+    },
+    "單字選擇" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Word Choice"
+          }
+        }
+      }
+    },
+    "單字選擇題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Word Choice Quiz"
+          }
+        }
+      }
+    },
+    "在這裡調整你的學習" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adjust Your Learning Here"
+          }
+        }
+      }
+    },
+    "執行錯誤" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Execution Error"
+          }
+        }
+      }
+    },
+    "外觀與語言" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Appearance & Language"
+          }
+        }
+      }
+    },
+    "太棒了！可以前往「查詢」找更多單字，繼續擴充你的字庫。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Great! Go to “Lookup” to find more words and keep expanding your wordbook."
+          }
+        }
+      }
+    },
+    "學習" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Learning"
+          }
+        }
+      }
+    },
+    "學習 %lld 個單字" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Learn %lld word"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Learn %lld words"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Learn %lld words"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "學習 %lld 個單字"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "學習 %lld 個單字"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "學習中" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Learning"
+          }
+        }
+      }
+    },
+    "學習摘要" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Learning Summary"
+          }
+        }
+      }
+    },
+    "學習重點" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Learning Highlights"
+          }
+        }
+      }
+    },
+    "完成" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Done"
+          }
+        }
+      }
+    },
+    "寄送" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Send"
+          }
+        }
+      }
+    },
+    "密碼（至少 6 個字元）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Password (at least 6 characters)"
+          }
+        }
+      }
+    },
+    "寫一句英文造句讓 AI 檢查" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Write an English sentence for AI to check"
+          }
+        }
+      }
+    },
+    "寫下聯想、例句或記憶方法，之後複習時可以快速回想。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Write down associations, example sentences, or memory techniques to help you recall them quickly when reviewing."
+          }
+        }
+      }
+    },
+    "寫下自己的記憶方式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Write down your own memory technique"
+          }
+        }
+      }
+    },
+    "尚未加入單字本" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Not in vocabulary book"
+          }
+        }
+      }
+    },
+    "尚未選擇" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Not selected"
+          }
+        }
+      }
+    },
+    "已加入單字本" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Added to vocabulary book"
+          }
+        }
+      }
+    },
+    "已在學習清單（完成測驗後自動提升熟悉度）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "In the learning list (familiarity automatically increases after completing quizzes)"
+          }
+        }
+      }
+    },
+    "已收藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Favorited"
+          }
+        }
+      }
+    },
+    "已熟悉" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mastered"
+          }
+        }
+      }
+    },
+    "已經有帳號？登入" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Already have an account? Log in"
+          }
+        }
+      }
+    },
+    "已達熟悉（測驗答錯會重新安排複習）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mastered (incorrect quiz answers will reschedule it for review)"
+          }
+        }
+      }
+    },
+    "已選 %lld / 20（至少 5 個）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Selected %lld / 20 (at least 5)"
+          }
+        }
+      }
+    },
+    "已選 %lld 個" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Selected %lld"
+          }
+        }
+      }
+    },
+    "帳號" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Account"
+          }
+        }
+      }
+    },
+    "常見搭配" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Common Collocations"
+          }
+        }
+      }
+    },
+    "建立帳號" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Create Account"
+          }
+        }
+      }
+    },
+    "建立帳號，開始保存你的學習進度" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Create an account to start saving your learning progress"
+          }
+        }
+      }
+    },
+    "建議調整" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Suggested Adjustment"
+          }
+        }
+      }
+    },
+    "形容詞" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adjective"
+          }
+        }
+      }
+    },
+    "待學習" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "To Learn"
+          }
+        }
+      }
+    },
+    "從今日目標開始" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Start with Today’s Goal"
+          }
+        }
+      }
+    },
+    "忘記密碼？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Forgot Password?"
+          }
+        }
+      }
+    },
+    "快速測試你的程度" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quickly Test Your Level"
+          }
+        }
+      }
+    },
+    "感興趣的主題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Topics of Interest"
+          }
+        }
+      }
+    },
+    "我的" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Profile"
+          }
+        }
+      }
+    },
+    "我的筆記" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "My Notes"
+          }
+        }
+      }
+    },
+    "或" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Or"
+          }
+        }
+      }
+    },
+    "拖移圖片，或用雙指縮放" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Drag the image or pinch to zoom"
+          }
+        }
+      }
+    },
+    "提示 %lld/3" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hint %lld/3"
+          }
+        }
+      }
+    },
+    "換個條件，或到「查詢」頁新增單字。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Try different filters, or add a word on the “Lookup” page."
+          }
+        }
+      }
+    },
+    "搜尋並選擇主題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Search and select a topic"
+          }
+        }
+      }
+    },
+    "搜尋主題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Search topics"
+          }
+        }
+      }
+    },
+    "搜尋單字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Search words"
+          }
+        }
+      }
+    },
+    "播放發音" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Play pronunciation"
+          }
+        }
+      }
+    },
+    "收藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Favorite"
+          }
+        }
+      }
+    },
+    "收起篩選" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hide filters"
+          }
+        }
+      }
+    },
+    "文法檢查" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Grammar check"
+          }
+        }
+      }
+    },
+    "新單字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "New words"
+          }
+        }
+      }
+    },
+    "新增" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Add"
+          }
+        }
+      }
+    },
+    "新增自訂主題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Add custom topic"
+          }
+        }
+      }
+    },
+    "易錯／使用提醒" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Common mistakes / Usage tips"
+          }
+        }
+      }
+    },
+    "更換圖片" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Change Photo"
+          }
+        }
+      }
+    },
+    "更自然的說法" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "More natural phrasing"
+          }
+        }
+      }
+    },
+    "會刪除目前的單字、收藏與學習紀錄，並重新載入內建單字包。Groq API Key 不會被刪除。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "This will delete the current words, favorites, and learning records, then reload the built-in word pack. The Groq API Key will not be deleted."
+          }
+        }
+      }
+    },
+    "未收藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Not favorited"
+          }
+        }
+      }
+    },
+    "本機 AI" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "On-device AI"
+          }
+        }
+      }
+    },
+    "本機推論中…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Running local inference…"
+          }
+        }
+      }
+    },
+    "本機模型狀態" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Local Model Status"
+          }
+        }
+      }
+    },
+    "本機資料" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Local Data"
+          }
+        }
+      }
+    },
+    "本機資料與帳號" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Local Data & Account"
+          }
+        }
+      }
+    },
+    "本次學習單字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Words in This Session"
+          }
+        }
+      }
+    },
+    "本次測驗結果" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Results for This Quiz"
+          }
+        }
+      }
+    },
+    "查看結果" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "View Results"
+          }
+        }
+      }
+    },
+    "查詢" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lookup"
+          }
+        }
+      }
+    },
+    "查詢單字與句子" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Look Up Words and Sentences"
+          }
+        }
+      }
+    },
+    "根據英文單字或中文意思，從選項中選出正確答案。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose the correct answer from the options based on the English word or Chinese meaning."
+          }
+        }
+      }
+    },
+    "檢查說明" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Review Notes"
+          }
+        }
+      }
+    },
+    "歡迎使用 LexiNote" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Welcome to LexiNote"
+          }
+        }
+      }
+    },
+    "歡迎使用詞記" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Welcome to LexiNote"
+          }
+        }
+      }
+    },
+    "歡迎來到 LexiNote" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Welcome to LexiNote"
+          }
+        }
+      }
+    },
+    "歡迎來到詞記" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Welcome to LexiNote"
+          }
+        }
+      }
+    },
+    "正確率" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Accuracy"
+          }
+        }
+      }
+    },
+    "每日 %lld 個單字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld words per day"
+          }
+        }
+      }
+    },
+    "每日目標 %lld 個單字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Daily goal: %lld words"
+          }
+        }
+      }
+    },
+    "每次約 %lld 題，已熟悉的單字不會再出現。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "About %lld questions each time; familiar words won’t appear again."
+          }
+        }
+      }
+    },
+    "沒有符合的單字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "No matching words"
+          }
+        }
+      }
+    },
+    "深色" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dark"
+          }
+        }
+      }
+    },
+    "淺色" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Light"
+          }
+        }
+      }
+    },
+    "清除" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Clear"
+          }
+        }
+      }
+    },
+    "清除並重新開始" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Clear and start over"
+          }
+        }
+      }
+    },
+    "清除個人資料並重新開始" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Clear personal data and start over"
+          }
+        }
+      }
+    },
+    "測驗" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quiz"
+          }
+        }
+      }
+    },
+    "測驗完成" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quiz complete"
+          }
+        }
+      }
+    },
+    "測驗結果會更新熟悉度，系統也會安排下一次複習時間。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quiz results update familiarity, and the system schedules the next review."
+          }
+        }
+      }
+    },
+    "準備測驗…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Preparing quiz…"
+          }
+        }
+      }
+    },
+    "準備登入…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Preparing to sign in…"
+          }
+        }
+      }
+    },
+    "無法建立學習內容" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Unable to create learning content"
+          }
+        }
+      }
+    },
+    "熟悉度分析" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Familiarity analysis"
+          }
+        }
+      }
+    },
+    "熟悉度會在每日測驗後自動累積或扣減" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Familiarity increases or decreases automatically after each daily quiz."
+          }
+        }
+      }
+    },
+    "熟悉度與複習" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Familiarity & Review"
+          }
+        }
+      }
+    },
+    "片語" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Phrase"
+          }
+        }
+      }
+    },
+    "片語動詞" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Phrasal verb"
+          }
+        }
+      }
+    },
+    "用加減調整" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adjust with + and −"
+          }
+        }
+      }
+    },
+    "登入" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Log In"
+          }
+        }
+      }
+    },
+    "登入後同步你的學習旅程" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Log in to sync your learning journey"
+          }
+        }
+      }
+    },
+    "登出" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Log Out"
+          }
+        }
+      }
+    },
+    "目前單字都學完了" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "You’ve learned all the current words"
+          }
+        }
+      }
+    },
+    "目前沒有儲存的例句" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "No saved example sentences"
+          }
+        }
+      }
+    },
+    "目前沒有可測驗的單字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "No words available for a quiz"
+          }
+        }
+      }
+    },
+    "目前沒有自訂主題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "No custom topics"
+          }
+        }
+      }
+    },
+    "目前程度" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Current Level"
+          }
+        }
+      }
+    },
+    "看句子，選出最適合的單字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Read the sentence and choose the best word."
+          }
+        }
+      }
+    },
+    "看單字或意思，選出正確答案" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose the correct answer from the word or its meaning."
+          }
+        }
+      }
+    },
+    "知道了" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Got It"
+          }
+        }
+      }
+    },
+    "確定要清除個人資料嗎？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Are you sure you want to clear your personal data?"
+          }
+        }
+      }
+    },
+    "確定要重置本機資料嗎？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Are you sure you want to reset local data?"
+          }
+        }
+      }
+    },
+    "移除頭像" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Remove Profile Picture"
+          }
+        }
+      }
+    },
+    "第 %lld / %lld 題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Question %lld of %lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "第 %1$lld / %2$lld 題"
+          }
+        }
+      }
+    },
+    "答對" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Correct"
+          }
+        }
+      }
+    },
+    "答對了！" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Correct!"
+          }
+        }
+      }
+    },
+    "答案不對，再接再厲" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "That's not correct—keep trying!"
+          }
+        }
+      }
+    },
+    "答錯" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Incorrect"
+          }
+        }
+      }
+    },
+    "答錯・已安排複習" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Incorrect · Review scheduled"
+          }
+        }
+      }
+    },
+    "答錯的單字會更早再次出現。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Words you get wrong will appear again sooner."
+          }
+        }
+      }
+    },
+    "管理主題分類" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Manage Topic Categories"
+          }
+        }
+      }
+    },
+    "管理自訂主題，讓單字本與查詢結果更容易依興趣整理。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Manage custom topics to organize wordbooks and lookup results by interest more easily."
+          }
+        }
+      }
+    },
+    "篩選主題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Filter Topics"
+          }
+        }
+      }
+    },
+    "繁體中文" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Traditional Chinese"
+          }
+        }
+      }
+    },
+    "翻看學習卡" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Review Flashcards"
+          }
+        }
+      }
+    },
+    "翻譯成" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Translate to"
+          }
+        }
+      }
+    },
+    "翻譯結果" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Translation Result"
+          }
+        }
+      }
+    },
+    "聽發音，用字母拼出單字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Listen to the pronunciation and spell the word."
+          }
+        }
+      }
+    },
+    "聽發音，直接在字母格輸入單字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Listen to the pronunciation and enter the word in the letter grid"
+          }
+        }
+      }
+    },
+    "聽音拼字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Listen & Spell"
+          }
+        }
+      }
+    },
+    "自然正確" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Natural and correct"
+          }
+        }
+      }
+    },
+    "自然說法" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Natural phrasing"
+          }
+        }
+      }
+    },
+    "自訂主題可向右滑動刪除。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Swipe right to delete custom topics."
+          }
+        }
+      }
+    },
+    "自訂與 AI 主題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Custom and AI Topics"
+          }
+        }
+      }
+    },
+    "至少選 5 個，最多 20 個，之後會優先安排相關字卡。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose at least 5 and at most 20 topics to prioritize related word cards."
+          }
+        }
+      }
+    },
+    "英文" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "English"
+          }
+        }
+      }
+    },
+    "補充解釋" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Additional explanation"
+          }
+        }
+      }
+    },
+    "設定每日目標" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Set Daily Goal"
+          }
+        }
+      }
+    },
+    "設定英文程度、每日學習目標與感興趣的主題，讓學習內容更貼近你。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Set your English level, daily learning goals, and topics of interest to make your learning content more relevant to you."
+          }
+        }
+      }
+    },
+    "詞記 LexiNote" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "LexiNote"
+          }
+        }
+      }
+    },
+    "語言設定目前先控制介面；單字與例句內容維持原資料，之後再加入完整多語內容。" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Language settings currently only control the interface; vocabulary and example sentence content remains in the original data for now, with full multilingual content to be added later."
+          }
+        }
+      }
+    },
+    "調整頭像" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adjust Avatar"
+          }
+        }
+      }
+    },
+    "請選出最接近的中文意思" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose the closest Chinese meaning"
+          }
+        }
+      }
+    },
+    "讓每天的學習，留下真正的記憶" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Turn daily learning into lasting memories."
+          }
+        }
+      }
+    },
+    "貼上 Groq API Key（gsk_...）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Paste Groq API Key (gsk_...)"
+          }
+        }
+      }
+    },
+    "貼上一句英文或文章，查看翻譯、文法問題與值得學習的重點。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Paste an English sentence or article to see the translation, grammar issues, and key learning points."
+          }
+        }
+      }
+    },
+    "跟隨系統" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Follow System"
+          }
+        }
+      }
+    },
+    "輸入 5–100" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enter 5–100"
+          }
+        }
+      }
+    },
+    "輸入中文或英文句子" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enter a sentence in Chinese or English"
+          }
+        }
+      }
+    },
+    "輸入你的暱稱" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enter your nickname"
+          }
+        }
+      }
+    },
+    "輸入單字、片語或句子，取得意思與用法。下一階段加入。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enter a word, phrase, or sentence to get its meaning and usage. Coming in a future update."
+          }
+        }
+      }
+    },
+    "輸入單字或片語" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enter a word or phrase"
+          }
+        }
+      }
+    },
+    "輸入自己寫的英文句子，查看文法、用字與更自然的改寫建議。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enter an English sentence you wrote to check its grammar and wording and get suggestions for a more natural rewrite."
+          }
+        }
+      }
+    },
+    "輸入英文句子" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enter an English sentence"
+          }
+        }
+      }
+    },
+    "輸入英文單字或片語，取得中文意思、CEFR、詞性、例句與收藏選項。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enter an English word or phrase to get its Chinese meaning, CEFR level, part of speech, example sentences, and an option to save it."
+          }
+        }
+      }
+    },
+    "輸入要翻譯的內容" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enter the content to translate"
+          }
+        }
+      }
+    },
+    "輸入註冊時使用的電子郵件。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enter the email address used to sign up."
+          }
+        }
+      }
+    },
+    "送出" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Submit"
+          }
+        }
+      }
+    },
+    "這個單字的中文意思是？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "What is the Chinese meaning of this word?"
+          }
+        }
+      }
+    },
+    "這回合完成了" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "You completed this round"
+          }
+        }
+      }
+    },
+    "這會清除暱稱、程度、每日目標、興趣與導覽狀態，但不會刪除內建單字、學習紀錄或 API Key。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "This will clear your nickname, level, daily goal, interests, and onboarding status, but it will not delete built-in words, learning records, or your API key."
+          }
+        }
+      }
+    },
+    "這裡可以查看 CEFR、詞性、中文意思、主題與英文發音。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Here you can view the CEFR level, part of speech, Chinese meaning, topic, and English pronunciation."
+          }
+        }
+      }
+    },
+    "這裡會顯示你的單字總數、學習中單字與已熟悉單字。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Here you'll see your total number of words, words you're learning, and words you've mastered."
+          }
+        }
+      }
+    },
+    "這項操作無法復原，但不會影響 Groq API Key。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "This action cannot be undone, but it won't affect your Groq API key."
+          }
+        }
+      }
+    },
+    "造句批改" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sentence Correction"
+          }
+        }
+      }
+    },
+    "連續 %lld 天" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld-day streak"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld-day streak"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld-day streak"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "連續 %lld 天"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "連續 %lld 天"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "選一個你能穩定維持的步調。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose a pace you can maintain."
+          }
+        }
+      }
+    },
+    "選一種方式開始" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose a way to get started"
+          }
+        }
+      }
+    },
+    "選出最適合填入句子的單字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose the word that best fits the sentence"
+          }
+        }
+      }
+    },
+    "選擇主題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose a topic"
+          }
+        }
+      }
+    },
+    "選擇你感興趣的主題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose topics you're interested in"
+          }
+        }
+      }
+    },
+    "選擇感興趣的主題" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose Topics You’re Interested In"
+          }
+        }
+      }
+    },
+    "選擇本機模型或 Groq Cloud；使用雲端模型時，API Key 只會保存於本機 Keychain。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose a local model or Groq Cloud; when using a cloud model, your API key is stored only in the local Keychain."
+          }
+        }
+      }
+    },
+    "選擇測驗方式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose a quiz mode"
+          }
+        }
+      }
+    },
+    "選擇翻譯目標語言，快速取得自然的中英翻譯。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose a target language for translation to quickly get natural Chinese-English translations."
+          }
+        }
+      }
+    },
+    "還沒有單字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "No words yet"
+          }
+        }
+      }
+    },
+    "還沒有帳號？建立帳號" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Don't have an account? Create an account"
+          }
+        }
+      }
+    },
+    "重置並重新載入" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Reset and Reload"
+          }
+        }
+      }
+    },
+    "重置單字本與學習紀錄" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Reset vocabulary and learning records."
+          }
+        }
+      }
+    },
+    "重置教學提示" : {
+
+    },
+    "重設密碼" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Reset Password"
+          }
+        }
+      }
+    },
+    "重設密碼結果" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Password Reset"
+          }
+        }
+      }
+    },
+    "開始使用" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Get Started"
+          }
+        }
+      }
+    },
+    "開始分析" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Analyze"
+          }
+        }
+      }
+    },
+    "開始批改" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Check"
+          }
+        }
+      }
+    },
+    "開始查詢" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Look Up"
+          }
+        }
+      }
+    },
+    "開始翻譯" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Translate"
+          }
+        }
+      }
+    },
+    "開始設定" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Start Setup"
+          }
+        }
+      }
+    },
+    "閱讀句子與中文翻譯，選出最適合放入空格的單字。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Read the sentence and Chinese translation, then choose the word that best fits in the blank."
+          }
+        }
+      }
+    },
+    "雙向翻譯" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Two-Way Translation"
+          }
+        }
+      }
+    },
+    "離開" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Leave"
+          }
+        }
+      }
+    },
+    "電子郵件" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Email"
+          }
+        }
+      }
+    },
+    "頭像" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Profile Picture"
+          }
+        }
+      }
+    },
+    "顯示模式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Display Mode"
+          }
+        }
+      }
+    },
+    "顯示答案" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Show Answer"
+          }
+        }
+      }
+    },
+    "點擊「學習」開始今天的單字卡，也可以直接進入測驗。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tap “Learn” to start today’s flashcards, or go directly to the quiz."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.3"
+}
