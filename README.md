@@ -8,7 +8,7 @@
   </p>
   <p><b>查詞、學習、測驗、複習：用本機 AI 整理的英文學習 App，介面乾淨、適合長時間閱讀</b></p>
   <p>
-    👉 <a href="">Medium 報告</a>
+    👉 <a href="https://medium.com/@peterabc219/249531f43410">Medium 報告</a>
     ｜ 🎬 <a href="https://youtu.be/hR1ezzhAMvE">Demo 影片</a>
   </p>
 </div>
